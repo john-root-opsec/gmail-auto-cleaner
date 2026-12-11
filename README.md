@@ -1,3 +1,13 @@
+<div align="center">
+  <img src="assets/banners/python-automation-hero.svg" alt="Gmail Auto Cleaner — Python Automation and Gmail API" width="100%" />
+</div>
+
+<div align="center">
+  <strong>PYTHON AUTOMATION</strong> · <strong>OAUTH 2.0</strong> · <strong>GMAIL API</strong>
+</div>
+
+---
+
 Gmail Cleaner
 Python · Gmail API · OAuth 2.0
 
@@ -6,6 +16,8 @@ Aplicação em Python para automatizar o gerenciamento de e-mails utilizando a G
 
 🇺🇸 About the project
 Python application for automating email management using the Gmail API and OAuth 2.0 authentication. The project uses batch processing and pagination to handle messages, reducing repetitive tasks while focusing on security and efficiency.
+
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated automation section divider" /></div>
 
 ## Features
 
@@ -16,6 +28,8 @@ Python application for automating email management using the Gmail API and OAuth
 - Email filtering through Gmail search queries
 - Progress reporting during execution
 - OAuth token storage and credential refresh
+
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated technology section divider" /></div>
 
 ## Technologies
 
@@ -28,6 +42,8 @@ Python application for automating email management using the Gmail API and OAuth
 - REST API
 - JSON
 
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated prerequisites section divider" /></div>
+
 ## Prerequisites
 
 - Kali Linux or another compatible Linux distribution
@@ -35,6 +51,8 @@ Python application for automating email management using the Gmail API and OAuth
 - pip
 - A Google account
 - A Google Cloud project with the Gmail API enabled
+
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated installation section divider" /></div>
 
 ## Installation
 
@@ -58,6 +76,8 @@ source venv/bin/activate
 pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 ```
 
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated cloud setup section divider" /></div>
+
 ## Google Cloud Setup
 
 1. Create a project in the [Google Cloud Console](https://console.cloud.google.com/).
@@ -67,6 +87,8 @@ pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 5. Download the credentials JSON file and save it as `credentials.json` in the project directory.
 
 **Security:** Never upload `credentials.json` or `token.json` to GitHub.
+
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated usage section divider" /></div>
 
 ## Usage
 
@@ -100,6 +122,20 @@ The terminal displays progress and the number of messages deleted.
 
 This script uses the Gmail API's `batchDelete` method, which permanently deletes messages without asking for confirmation. Test with a suitable account before running it on important mailboxes.
 
+<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated project status section divider" /></div>
+
 ## Project Status
 
 Personal Python automation project developed and executed in a Kali Linux terminal. It demonstrates Gmail API integration, OAuth 2.0 authentication, Python scripting, virtual environment management, and automated email processing.
+
+
+---
+
+<div align="center">
+  <img src="assets/diagrams/gmail-automation-workflow.svg" width="100%" alt="Conceptual Gmail Auto Cleaner workflow from user authorization to terminal progress" />
+  <sub>Conceptual workflow based on the documented project behavior.</sub>
+</div>
+
+<div align="center">
+  <sub>Built with Python · Gmail API · OAuth 2.0</sub>
+</div>
