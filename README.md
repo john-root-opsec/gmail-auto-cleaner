@@ -127,7 +127,6 @@ The terminal displays progress and the number of messages deleted.
 
 This script uses the Gmail API's `batchDelete` method, which permanently deletes messages without asking for confirmation. Test with a suitable account before running it on important mailboxes.
 
-<div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated project status section divider" /></div>
 
 <div align="center">
   <img src="assets/banners/automation-divider.svg" width="100%" alt="Animated execution evidence section divider" />
