@@ -17,6 +17,11 @@ Aplicação em Python para automatizar o gerenciamento de e-mails utilizando a G
 🇺🇸 About the project
 Python application for automating email management using the Gmail API and OAuth 2.0 authentication. The project uses batch processing and pagination to handle messages, reducing repetitive tasks while focusing on security and efficiency.
 
+<div align="center">
+  <img src="assets/diagrams/gmail-automation-workflow.svg" width="100%" alt="Conceptual Gmail Auto Cleaner workflow from user authorization to terminal progress" />
+  <sub>Conceptual workflow based on the documented project behavior.</sub>
+</div>
+
 <div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated automation section divider" /></div>
 
 ## Features
@@ -124,18 +129,31 @@ This script uses the Gmail API's `batchDelete` method, which permanently deletes
 
 <div align="center"><img src="assets/banners/automation-divider.svg" width="100%" alt="Animated project status section divider" /></div>
 
+<div align="center">
+  <img src="assets/banners/automation-divider.svg" width="100%" alt="Animated execution evidence section divider" />
+</div>
+
+## Execution Evidence
+
+<div align="center">
+  <strong>CODE STRUCTURE</strong><br/>
+  <img src="code.png" alt="Python source code screenshot" width="88%" />
+  <sub>Source code evidence.</sub>
+</div>
+
+<div align="center">
+  <strong>OAUTH AUTHORIZATION</strong><br/>
+  <img src="oauth-authorization.png" alt="OAuth authorization screenshot" width="88%" />
+  <sub>OAuth 2.0 authorization evidence.</sub>
+</div>
+
+<div align="center">
+  <strong>TERMINAL EXECUTION</strong><br/>
+  <img src="execution.png" alt="Terminal execution screenshot" width="88%" />
+  <sub>Execution and progress output evidence.</sub>
+</div>
+
 ## Project Status
 
 Personal Python automation project developed and executed in a Kali Linux terminal. It demonstrates Gmail API integration, OAuth 2.0 authentication, Python scripting, virtual environment management, and automated email processing.
 
-
----
-
-<div align="center">
-  <img src="assets/diagrams/gmail-automation-workflow.svg" width="100%" alt="Conceptual Gmail Auto Cleaner workflow from user authorization to terminal progress" />
-  <sub>Conceptual workflow based on the documented project behavior.</sub>
-</div>
-
-<div align="center">
-  <sub>Built with Python · Gmail API · OAuth 2.0</sub>
-</div>
